@@ -5,6 +5,12 @@
 			}
 		}
 
+        int i = 1;
+		while(i<10) {
+			System.out.println(6*i);
+			i=i+1;
+		}
+
 
 ## 구구단 출력하기(변수)
 
