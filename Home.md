@@ -24,14 +24,16 @@
 
 	System.out.println("출력할 단을 입력하세요>>");
 	Scanner scn = new Scanner(System.in);
-        int number = scn.nextInt();
-	System.out.println(number+"*1"+"="+number*1);
-	System.out.println(number+"*2"+"="+number*2);
-	System.out.println(number+"*3"+"="+number*3);
-	System.out.println(number+"*4"+"="+number*4);
-	System.out.println(number+"*5"+"="+number*5);
-	System.out.println(number+"*6"+"="+number*6);
-	System.out.println(number+"*7"+"="+number*7);
-	System.out.println(number+"*8"+"="+number*8);
-	System.out.println(number+"*9"+"="+number*9);
+	int number = scn.nextInt();
+	System.out.println("사용자가 입력한 값 : " + number);
+	
+	if(number<2) {
+		System.out.println("값을 잘못 입력하였습니다.");
+	} else if(number>9) {
+		System.out.println("값을 잘못 입력하였습니다.");
+	}else {
+		for(int i =1; i<10; i++) {
+			System.out.println(number+"*"+i+"="+ number*i);
+		}
+	}
 		
